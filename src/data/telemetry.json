@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-09-27T11:00:00",
-    "date": "2026-09-27",
-    "hour": 11,
-    "temp": 19.1,
-    "wind": 7.2,
-    "rain": 0.01,
-    "status": "Restricted",
-    "humidity": 49.3,
-    "pressure": 1028.4,
-    "delta_t": 9.7,
-    "foraging_intensity": 0,
-    "rolling_gdd": 3.7
-  },
-  {
     "timestamp": "2026-09-27T16:00:00",
     "date": "2026-09-27",
     "hour": 16,
@@ -3356,6 +3342,20 @@
     "humidity": 99.3,
     "pressure": 1023.8,
     "delta_t": 0.0,
+    "foraging_intensity": 0,
+    "rolling_gdd": 0
+  },
+  {
+    "timestamp": "2026-12-16T19:00:00",
+    "date": "2026-12-16",
+    "hour": 19,
+    "temp": 4.3,
+    "wind": 3.6,
+    "rain": 0.9,
+    "status": "Restricted",
+    "humidity": 95.8,
+    "pressure": 1021.2,
+    "delta_t": 0.2,
     "foraging_intensity": 0,
     "rolling_gdd": 0
   }
