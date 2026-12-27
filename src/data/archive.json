@@ -3238,5 +3238,17 @@
     "cumulative_gdd": 1296.05,
     "flight_hours": 0,
     "avg_delta_t": 0.2
+  },
+  {
+    "date": "2026-12-26",
+    "t_max": 4.5,
+    "t_min": 3.8,
+    "avg_pressure": 1029.7,
+    "total_rain": 4.0,
+    "avg_humidity": 85.9,
+    "daily_gdd": 0,
+    "cumulative_gdd": 1296.05,
+    "flight_hours": 0,
+    "avg_delta_t": 0.6
   }
 ]
